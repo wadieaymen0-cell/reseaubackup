@@ -1,0 +1,106 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "submit": "Submit",
+    "upload": "Upload",
+    "download": "Download",
+    "share": "Share",
+    "like": "Like",
+    "comment": "Comment",
+    "follow": "Follow",
+    "unfollow": "Unfollow",
+    "send": "Send",
+    "reply": "Reply",
+    "view": "View",
+    "more": "More",
+    "less": "Less"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "signInWith": "Sign in with",
+    "signUpWith": "Sign up with"
+  },
+  "navigation": {
+    "home": "Home",
+    "feed": "Feed",
+    "messages": "Messages",
+    "network": "Network",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "communities": "Communities",
+    "events": "Events",
+    "cofounderMatch": "Cofounder Match"
+  },
+  "feed": {
+    "createPost": "Create Post",
+    "whatsOnYourMind": "What's on your mind?",
+    "noPosts": "No posts yet",
+    "loadMore": "Load More",
+    "posted": "Posted",
+    "ago": "ago"
+  },
+  "messages": {
+    "newMessage": "New Message",
+    "noMessages": "No messages",
+    "typeMessage": "Type a message...",
+    "sendMessage": "Send Message",
+    "deleteMessage": "Delete Message",
+    "deleteMessageConfirm": "Are you sure you want to delete this message?",
+    "conversation": "Conversation",
+    "with": "with"
+  },
+  "profile": {
+    "editProfile": "Edit Profile",
+    "viewProfile": "View Profile",
+    "followers": "Followers",
+    "following": "Following",
+    "connections": "Connections",
+    "posts": "Posts",
+    "about": "About",
+    "skills": "Skills",
+    "interests": "Interests",
+    "location": "Location",
+    "company": "Company",
+    "position": "Position",
+    "bio": "Bio"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "unauthorized": "You are not authorized to perform this action.",
+    "notFound": "The requested resource was not found.",
+    "serverError": "Server error. Please try again later.",
+    "validationError": "Please check your input and try again."
+  },
+  "seo": {
+    "title": "ReseautageClub - Connect, Share, Build",
+    "description": "Join a community of founders, innovators, and dreamers building the future together.",
+    "keywords": "networking, entrepreneurs, founders, innovation, community, startup, business"
+  }
+}
+

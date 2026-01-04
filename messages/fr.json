@@ -1,0 +1,106 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "submit": "Soumettre",
+    "upload": "Télécharger",
+    "download": "Télécharger",
+    "share": "Partager",
+    "like": "J'aime",
+    "comment": "Commenter",
+    "follow": "Suivre",
+    "unfollow": "Ne plus suivre",
+    "send": "Envoyer",
+    "reply": "Répondre",
+    "view": "Voir",
+    "more": "Plus",
+    "less": "Moins"
+  },
+  "auth": {
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se déconnecter",
+    "email": "Email",
+    "password": "Mot de passe",
+    "fullName": "Nom complet",
+    "forgotPassword": "Mot de passe oublié ?",
+    "rememberMe": "Se souvenir de moi",
+    "createAccount": "Créer un compte",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?",
+    "dontHaveAccount": "Vous n'avez pas de compte ?",
+    "signInWith": "Se connecter avec",
+    "signUpWith": "S'inscrire avec"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "feed": "Fil d'actualité",
+    "messages": "Messages",
+    "network": "Réseau",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "notifications": "Notifications",
+    "communities": "Communautés",
+    "events": "Événements",
+    "cofounderMatch": "Recherche de cofondateur"
+  },
+  "feed": {
+    "createPost": "Créer une publication",
+    "whatsOnYourMind": "À quoi pensez-vous ?",
+    "noPosts": "Aucune publication pour le moment",
+    "loadMore": "Charger plus",
+    "posted": "Publié",
+    "ago": "il y a"
+  },
+  "messages": {
+    "newMessage": "Nouveau message",
+    "noMessages": "Aucun message",
+    "typeMessage": "Tapez un message...",
+    "sendMessage": "Envoyer le message",
+    "deleteMessage": "Supprimer le message",
+    "deleteMessageConfirm": "Êtes-vous sûr de vouloir supprimer ce message ?",
+    "conversation": "Conversation",
+    "with": "avec"
+  },
+  "profile": {
+    "editProfile": "Modifier le profil",
+    "viewProfile": "Voir le profil",
+    "followers": "Abonnés",
+    "following": "Abonnements",
+    "connections": "Connexions",
+    "posts": "Publications",
+    "about": "À propos",
+    "skills": "Compétences",
+    "interests": "Centres d'intérêt",
+    "location": "Localisation",
+    "company": "Entreprise",
+    "position": "Poste",
+    "bio": "Biographie"
+  },
+  "errors": {
+    "generic": "Une erreur s'est produite. Veuillez réessayer.",
+    "network": "Erreur réseau. Veuillez vérifier votre connexion.",
+    "unauthorized": "Vous n'êtes pas autorisé à effectuer cette action.",
+    "notFound": "La ressource demandée n'a pas été trouvée.",
+    "serverError": "Erreur serveur. Veuillez réessayer plus tard.",
+    "validationError": "Veuillez vérifier votre saisie et réessayer."
+  },
+  "seo": {
+    "title": "ReseautageClub - Connecter, Partager, Construire",
+    "description": "Rejoignez une communauté de fondateurs, d'innovateurs et de rêveurs qui construisent l'avenir ensemble.",
+    "keywords": "réseautage, entrepreneurs, fondateurs, innovation, communauté, startup, entreprise"
+  }
+}
+
